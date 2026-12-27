@@ -1,5 +1,5 @@
-![go](https://github.com/arashrasoulzadeh/deepzy/actions/workflows/go.yml/badge.svg)
-![codeql-analytis](https://github.com/arashrasoulzadeh/deepzy/actions/workflows/codeql-analysis.yml/badge.svg)
+![go](https://github.com/arashrasoulzadeh/depsy/actions/workflows/go.yml/badge.svg)
+![codeql-analysis](https://github.com/arashrasoulzadeh/depsy/actions/workflows/codeql-analysis.yml/badge.svg)
 
 Simple application to manage basic deployments
 
@@ -22,11 +22,11 @@ for example :
 You need to specify `become : true` in each step that you want to be run only in root environment. default if false.
 
 #### Pass On error
-You may specify `pass_on_error: true` in each step that you want to be skipped if an error occured. default if false.
+You may specify `pass_on_error: true` in each step that you want to be skipped if an error occurred. default if false.
 
 
 #### Hook Support 
-In each step, you can provide a hook `POST` url, the url will recieve following data when each step starts running:
+In each step, you can provide a hook `POST` url, the url will receive following data when each step starts running:
 ```json
 {
   "step":"step name",
